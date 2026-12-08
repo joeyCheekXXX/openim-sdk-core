@@ -118,7 +118,7 @@ func (d *DataBase) initDB(ctx context.Context, logLevel int) error {
 	d.mRWMutex.Lock()
 	defer d.mRWMutex.Unlock()
 
-	path := d.dbDir + "/OpenIM_" + constant.BigVersion + "_" + d.loginUserID + ".db"
+	path := d.dbDir + "/" + constant.BigVersion + "_" + d.loginUserID + ".db"
 	dbFileName, err := filepath.Abs(path)
 	if err != nil {
 		return err
